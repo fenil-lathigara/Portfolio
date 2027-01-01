@@ -1,0 +1,406 @@
+@model HomeViewModel
+@{
+    ViewData["Title"] = "Fenil Lathigara · .NET Software Engineer";
+    ViewData["Description"] = "Fenil Lathigara is a .NET software engineer with 3+ years of experience building software and APIs with C#, ASP.NET Core, and Microsoft Azure.";
+}
+
+<section class="hero" id="top" aria-labelledby="hero-heading">
+    <div class="shell hero-grid@(Model.PhotoUrl is null ? "" : " hero-grid-with-photo")">
+        <div>
+            <h1 id="hero-heading">Fenil Lathigara</h1>
+            <p class="tagline">.NET Software Engineer <span aria-hidden="true">·</span> C# <span aria-hidden="true">·</span> ASP.NET Core <span aria-hidden="true">·</span> Microsoft Azure</p>
+            <p class="lede">I have 3+ years of experience building software and APIs, primarily with .NET.</p>
+            <p class="open-to-work"><span class="status-dot" aria-hidden="true"></span> Open to work</p>
+            <div class="actions">
+                <a class="button button-primary" href="#projects">View Projects</a>
+                <a class="button button-navy" href="#contact">Contact Me</a>
+                <a class="button button-secondary" href="@Model.LinkedInUrl" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a class="button button-secondary" href="@Model.GitHubUrl" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+                @if (Model.ResumeUrl is not null)
+                {
+                    <a class="button button-secondary" href="@Model.ResumeUrl" download>Download Resume</a>
+                }
+            </div>
+        </div>
+        @if (Model.PhotoUrl is not null)
+        {
+            <figure class="portrait-frame">
+                <img class="portrait" src="@Model.PhotoUrl" alt="Portrait of Fenil Lathigara" width="864" height="960" />
+                <figcaption>Fenil Lathigara <span>.NET Software Engineer</span></figcaption>
+            </figure>
+        }
+    </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-heading">
+    <div class="shell">
+        <h2 id="about-heading">About</h2>
+        <p class="section-intro">I am a .NET-focused software engineer with experience in backend APIs, MVC applications, SQL Server, Azure, integrations, and application modernization.</p>
+    </div>
+</section>
+
+<section class="section" id="experience" aria-labelledby="experience-heading">
+    <div class="shell">
+        <h2 id="experience-heading">Experience</h2>
+        <div class="role-list">
+            <article class="role">
+                <h3>Software Engineer</h3>
+                <p class="role-org">Estatic Infotech Pvt. Ltd.</p>
+                <p class="role-dates"><time datetime="2025-10">October 2025</time> – <time datetime="2026-11">November 2026</time></p>
+                <p>Worked as a Software Engineer through November 2026. Resigned on 24 November 2026.</p>
+            </article>
+            <article class="role">
+                <h3>Software Trainee, then Associate Software Engineer</h3>
+                <p class="role-org">The One Technologies</p>
+                <p class="role-dates"><time datetime="2023-01">January 2023</time> – <time datetime="2025-09">September 2025</time></p>
+                <p>Worked as a Software Trainee and then as an Associate Software Engineer. Completed approximately six months of internship and training before onboarding as an Associate Software Engineer.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="projects" aria-labelledby="projects-heading">
+    <div class="shell">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <p class="section-intro">Each card names the part I worked on. Where a teammate built the frontend, that is stated separately.</p>
+        <div class="project-grid">
+            <article class="project-card project-card-featured">
+                <header>
+                    <h3>Zo Financial</h3>
+                    <p class="project-meta">FinTech · Alaska, USA</p>
+                </header>
+                <p>Lease-to-own financing platform with user, retailer, and admin portals.</p>
+                <h4>My work</h4>
+                <p>Contributed to frontend and backend functionality using .NET 6 MVC, C#, and SQL Server.</p>
+                <ul class="tech-list" aria-label="Technologies for Zo Financial">
+                    <li>.NET 6</li>
+                    <li>ASP.NET MVC</li>
+                    <li>C#</li>
+                    <li>SQL Server</li>
+                </ul>
+            </article>
+
+            <article class="project-card project-card-featured">
+                <header>
+                    <h3>RADEP</h3>
+                    <p class="project-meta">E-learning / traffic violation education · Virginia, USA</p>
+                </header>
+                <p>Users purchase courses, view training content, complete quizzes and final assessments, and receive certificates.</p>
+                <h4>My work</h4>
+                <p>Contributed to frontend and backend development using .NET 8 MVC and SQL Server, including application business logic for the user and admin portals.</p>
+                <ul class="tech-list" aria-label="Technologies for RADEP">
+                    <li>.NET 8</li>
+                    <li>ASP.NET MVC</li>
+                    <li>SQL Server</li>
+                </ul>
+            </article>
+
+            <article class="project-card project-card-featured">
+                <header>
+                    <h3>Audit Management System</h3>
+                    <p class="project-meta">Audit activity management · Italy</p>
+                </header>
+                <p>Role-based audit activity management with document uploads and email notifications.</p>
+                <h4>My work</h4>
+                <p>Worked on backend APIs using .NET 8 Web API, C#, SQL Server, and RabbitMQ, including role-based access and background email processing.</p>
+                <p class="teammate-note">The React frontend was developed by another team member.</p>
+                <ul class="tech-list" aria-label="Technologies for Audit Management System">
+                    <li>.NET 8</li>
+                    <li>ASP.NET Core Web API</li>
+                    <li>C#</li>
+                    <li>SQL Server</li>
+                    <li>RabbitMQ</li>
+                </ul>
+            </article>
+
+            <article class="project-card project-card-featured">
+                <header>
+                    <h3>Airport Executive</h3>
+                    <p class="project-meta">Travel / transportation · UK</p>
+                </header>
+                <p>Chauffeur booking platform supporting journeys and multiple currencies.</p>
+                <h4>My work</h4>
+                <p>Worked on .NET 8 Web APIs, SQL Server, Stripe payments, and Azure deployment.</p>
+                <p class="teammate-note">The Flutter mobile frontend was developed by another team member.</p>
+                <ul class="tech-list" aria-label="Technologies for Airport Executive">
+                    <li>.NET 8</li>
+                    <li>ASP.NET Core Web API</li>
+                    <li>SQL Server</li>
+                    <li>Stripe</li>
+                    <li>Microsoft Azure</li>
+                </ul>
+            </article>
+
+            <article class="project-card project-card-featured">
+                <header>
+                    <h3>Kalimera AI</h3>
+                    <p class="project-meta">AI voice agent · Cyprus</p>
+                </header>
+                <p>AI voice platform where callers interact with an AI agent that communicates with application services through an audio socket connection.</p>
+                <h4>My work</h4>
+                <p>Worked on .NET 8 Web APIs, RAG-based retrieval, embeddings, and Pinecone storage and retrieval.</p>
+                <p class="teammate-note">The Next.js frontend was developed by other team members.</p>
+                <ul class="tech-list" aria-label="Technologies for Kalimera AI">
+                    <li>.NET 8</li>
+                    <li>ASP.NET Core Web API</li>
+                    <li>RAG</li>
+                    <li>Embeddings</li>
+                    <li>Pinecone</li>
+                </ul>
+            </article>
+
+            <article class="project-card project-card-featured">
+                <header>
+                    <h3>Outlook Add-in</h3>
+                    <p class="project-meta">Legal / productivity automation · USA</p>
+                </header>
+                <p>Custom Outlook add-in with dynamic forms, token-based SSO, Microsoft Graph email features, and third-party API integrations.</p>
+                <h4>My work</h4>
+                <p>Worked on the JavaScript/Node.js add-in and .NET 8 Web APIs, SQL Server, Azure resources, authentication, and scheduled email services.</p>
+                <ul class="tech-list" aria-label="Technologies for Outlook Add-in">
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>.NET 8</li>
+                    <li>ASP.NET Core Web API</li>
+                    <li>SQL Server</li>
+                    <li>Microsoft Graph API</li>
+                    <li>Microsoft Azure</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <h3>My Airway</h3>
+                    <p class="project-meta">Air cargo management · Australia</p>
+                </header>
+                <p>Legacy PHP application being migrated to Blazor for shipment and cargo management.</p>
+                <h4>My work</h4>
+                <p>Contributed to the Blazor migration and FedEx and DHL logistics API integrations.</p>
+                <ul class="tech-list" aria-label="Technologies for My Airway">
+                    <li>Blazor</li>
+                    <li>FedEx API</li>
+                    <li>DHL API</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <h3>IronFitYou Data Analysis</h3>
+                    <p class="project-meta">Fitness analytics · Brazil</p>
+                </header>
+                <h4>My work</h4>
+                <p>Worked on Python data processing and analysis using MongoDB data. Developed FastAPI endpoints and implemented outlier detection and identification of irregular data patterns.</p>
+                <ul class="tech-list" aria-label="Technologies for IronFitYou Data Analysis">
+                    <li>Python</li>
+                    <li>FastAPI</li>
+                    <li>MongoDB</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <p class="phase-label">Pelebox · Phase 1 of 2</p>
+                    <h3>Technovera Pelebox</h3>
+                    <p class="project-meta">Enterprise application recovery · South Africa</p>
+                </header>
+                <p>Client application source code was recovered from deployed .NET binaries using ILSpy.</p>
+                <h4>My work</h4>
+                <p>Worked on recovering approximately 10 API projects and 12 Windows scheduled jobs, resolving compilation and runtime issues, and deploying the recovered applications on Azure. The recovered applications included ASP.NET Framework 4.7.2 and .NET 6.</p>
+                <ul class="tech-list" aria-label="Technologies for Technovera Pelebox">
+                    <li>ILSpy</li>
+                    <li>ASP.NET Framework 4.7.2</li>
+                    <li>.NET 6</li>
+                    <li>Microsoft Azure</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <p class="phase-label">Pelebox · Phase 2 of 2</p>
+                    <h3>Pelebox Software Update</h3>
+                    <p class="project-meta">Application modernization · South Africa</p>
+                </header>
+                <p>Follow-up modernization of the Pelebox applications.</p>
+                <h4>My work</h4>
+                <p>Worked on upgrading legacy ASP.NET Framework 4.7.2 and .NET 6 applications to .NET 8, using Entity Framework Core and SQL Server, and implementing Azure DevOps CI/CD.</p>
+                <ul class="tech-list" aria-label="Technologies for Pelebox Software Update">
+                    <li>.NET 8</li>
+                    <li>Entity Framework Core</li>
+                    <li>SQL Server</li>
+                    <li>Azure DevOps</li>
+                    <li>CI/CD</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <h3>Conversion Intelligence</h3>
+                    <p class="project-meta">AI / social media lead management · USA</p>
+                </header>
+                <p>Lead capture and management platform for real estate professionals, with social-media interactions feeding an automated lead flow.</p>
+                <h4>My work</h4>
+                <p>Worked on React, Node.js, Azure Functions, Microsoft Entra ID, Azure SQL, ManyChat integrations, and AI-powered social content generation with Anthropic models.</p>
+                <ul class="tech-list" aria-label="Technologies for Conversion Intelligence">
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Azure Functions</li>
+                    <li>Microsoft Entra ID</li>
+                    <li>Azure SQL</li>
+                    <li>ManyChat</li>
+                    <li>Anthropic</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <h3>Transit Authority</h3>
+                    <p class="project-meta">Transportation analytics · USA</p>
+                </header>
+                <h4>My work</h4>
+                <p>Developed Python Azure Functions and configured Azure infrastructure for application security, monitoring, logging, alerting, and deployment. That work included Azure Key Vault, Application Insights, Log Analytics, Workbooks, Azure Alert Rules, and Azure DevOps CI/CD.</p>
+                <p class="teammate-note">The frontend and analytics dashboard UI were built by other team members.</p>
+                <ul class="tech-list" aria-label="Technologies for Transit Authority">
+                    <li>Python</li>
+                    <li>Azure Functions</li>
+                    <li>Azure Key Vault</li>
+                    <li>Application Insights</li>
+                    <li>Log Analytics</li>
+                    <li>Azure Workbooks</li>
+                    <li>Azure Alert Rules</li>
+                    <li>Azure DevOps</li>
+                    <li>CI/CD</li>
+                </ul>
+            </article>
+
+            <article class="project-card">
+                <header>
+                    <h3>Energy ESI</h3>
+                    <p class="project-meta">Energy / oil and gas · Dubai, UAE</p>
+                </header>
+                <h4>My work</h4>
+                <p>Worked on Oracle database views, stored procedures, functions, PL/SQL packages, and database-level processing.</p>
+                <ul class="tech-list" aria-label="Technologies for Energy ESI">
+                    <li>Oracle</li>
+                    <li>PL/SQL</li>
+                </ul>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="skills" aria-labelledby="skills-heading">
+    <div class="shell">
+        <h2 id="skills-heading">Skills</h2>
+        <p class="section-intro">These are technologies used in the projects above.</p>
+        <div class="skill-groups">
+            <section class="skill-group" aria-labelledby="skills-dotnet">
+                <h3 id="skills-dotnet">.NET and backend</h3>
+                <ul>
+                    <li>C#</li>
+                    <li>.NET 6</li>
+                    <li>.NET 8</li>
+                    <li>ASP.NET Core Web API</li>
+                    <li>ASP.NET MVC</li>
+                    <li>Entity Framework Core</li>
+                </ul>
+            </section>
+            <section class="skill-group" aria-labelledby="skills-data">
+                <h3 id="skills-data">Data</h3>
+                <ul>
+                    <li>SQL Server</li>
+                    <li>SQL</li>
+                    <li>Oracle</li>
+                    <li>PL/SQL</li>
+                    <li>MongoDB</li>
+                </ul>
+            </section>
+            <section class="skill-group" aria-labelledby="skills-azure">
+                <h3 id="skills-azure">Azure and delivery</h3>
+                <ul>
+                    <li>Microsoft Azure</li>
+                    <li>Azure Functions</li>
+                    <li>Azure DevOps</li>
+                    <li>CI/CD</li>
+                    <li>Key Vault</li>
+                    <li>Application Insights</li>
+                    <li>Log Analytics</li>
+                </ul>
+            </section>
+            <section class="skill-group" aria-labelledby="skills-integrations">
+                <h3 id="skills-integrations">Integrations and services</h3>
+                <ul>
+                    <li>Microsoft Graph API</li>
+                    <li>Microsoft Entra ID</li>
+                    <li>RabbitMQ</li>
+                    <li>Stripe</li>
+                    <li>ManyChat</li>
+                </ul>
+            </section>
+            <section class="skill-group" aria-labelledby="skills-other">
+                <h3 id="skills-other">Other project technologies</h3>
+                <ul>
+                    <li>Blazor</li>
+                    <li>Python</li>
+                    <li>FastAPI</li>
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>React</li>
+                    <li>Pinecone</li>
+                    <li>RAG</li>
+                    <li>Embeddings</li>
+                    <li>AI integrations</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="availability" aria-labelledby="availability-heading">
+    <div class="shell">
+        <h2 id="availability-heading">Availability</h2>
+        <div class="availability-grid">
+            <article class="info-card">
+                <h3>On-site and hybrid</h3>
+                <p>Ahmedabad, Rajkot, Vadodara (Baroda), and Gandhinagar, Gujarat, India.</p>
+            </article>
+            <article class="info-card">
+                <h3>Fully remote</h3>
+                <p>Open to roles with companies worldwide, including the USA, Australia, and the UK.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contact-heading">
+    <div class="shell">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="section-intro">Email and LinkedIn are the direct ways to reach me. This site does not use a contact form.</p>
+        <div class="contact-card">
+            <dl class="contact-list">
+                <div>
+                    <dt>Email</dt>
+                    <dd><a href="mailto:@Model.Email">@Model.Email</a></dd>
+                </div>
+                <div>
+                    <dt>Phone</dt>
+                    <dd><a href="tel:@Model.PhoneTel">@Model.PhoneDisplay</a></dd>
+                </div>
+                <div>
+                    <dt>LinkedIn</dt>
+                    <dd><a href="@Model.LinkedInUrl" target="_blank" rel="noopener noreferrer">linkedin.com/in/fenil-lathigara<span class="visually-hidden"> (opens in a new tab)</span></a></dd>
+                </div>
+                <div>
+                    <dt>GitHub</dt>
+                    <dd><a href="@Model.GitHubUrl" target="_blank" rel="noopener noreferrer">github.com/fenil-lathigara<span class="visually-hidden"> (opens in a new tab)</span></a></dd>
+                </div>
+                @if (Model.ResumeUrl is not null)
+                {
+                    <div>
+                        <dt>Resume</dt>
+                        <dd><a href="@Model.ResumeUrl" download>Download resume PDF</a></dd>
+                    </div>
+                }
+            </dl>
+        </div>
+</div>
+</section>
