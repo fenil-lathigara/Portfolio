@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="@(ViewData["Description"] ?? "Personal portfolio of Fenil Lathigara, a .NET software engineer.")" />
+    <meta name="theme-color" content="#0e2744" />
+    <title>@ViewData["Title"]</title>
+    <script>document.documentElement.classList.remove("no-js");</script>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="icon" href="~/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-bar">
+            <a class="brand" asp-controller="Home" asp-action="Index">Fenil Lathigara</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+            <nav id="site-nav" class="site-nav" aria-label="Primary">
+                <ul>
+                    <li><a asp-controller="Home" asp-action="Index" asp-fragment="about">About</a></li>
+                    <li><a asp-controller="Home" asp-action="Index" asp-fragment="experience">Experience</a></li>
+                    <li><a asp-controller="Home" asp-action="Index" asp-fragment="projects">Projects</a></li>
+                    <li><a asp-controller="Home" asp-action="Index" asp-fragment="skills">Skills</a></li>
+                    <li><a asp-controller="Home" asp-action="Index" asp-fragment="availability">Availability</a></li>
+                    <li><a asp-controller="Home" asp-action="Index" asp-fragment="contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        @RenderBody()
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-grid">
+            <div>
+                <p class="footer-name">Fenil Lathigara</p>
+                <p class="footer-role">.NET Software Engineer</p>
+                <p class="footer-role"><a href="mailto:fenil.lathigara01@@gmail.com">fenil.lathigara01@@gmail.com</a></p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a asp-controller="Home" asp-action="Index" asp-fragment="about">About</a>
+                <a asp-controller="Home" asp-action="Index" asp-fragment="experience">Experience</a>
+                <a asp-controller="Home" asp-action="Index" asp-fragment="projects">Projects</a>
+                <a asp-controller="Home" asp-action="Index" asp-fragment="skills">Skills</a>
+                <a asp-controller="Home" asp-action="Index" asp-fragment="availability">Availability</a>
+                <a asp-controller="Home" asp-action="Index" asp-fragment="contact">Contact</a>
+                <a asp-controller="Home" asp-action="Privacy">Privacy</a>
+            </nav>
+            <p class="footer-copy">&copy; @DateTime.UtcNow.Year Fenil Lathigara</p>
+        </div>
+    </footer>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

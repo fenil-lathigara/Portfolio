@@ -1,0 +1,15 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "Something went wrong · Fenil Lathigara";
+    ViewData["Description"] = "An error occurred while loading this page.";
+}
+
+<article class="shell page-content">
+    <h1>Something went wrong</h1>
+    <p>This page could not be loaded. Please try again, or email <a href="mailto:fenil.lathigara01@@gmail.com">fenil.lathigara01@@gmail.com</a>.</p>
+    @if (Model.ShowRequestId)
+    {
+        <p>Reference: <code>@Model.RequestId</code></p>
+    }
+    <p><a asp-controller="Home" asp-action="Index">Back to the portfolio</a></p>
+</article>
